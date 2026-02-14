@@ -14,13 +14,9 @@ export default function SignUpPage() {
     event.preventDefault();
     setFeedbackMessage("Creating account...");
 
-    const emailRedirectTo = `${window.location.origin}/auth/callback?next=/`;
     const { error } = await supabase.auth.signUp({
       email: emailAddress,
       password,
-      options: {
-        emailRedirectTo,
-      },
     });
 
     if (error) {
@@ -28,9 +24,7 @@ export default function SignUpPage() {
       return;
     }
 
-    setFeedbackMessage(
-      "Signup successful. Check your inbox and verify your email before logging in.",
-    );
+    setFeedbackMessage("Account created successfully.");
     setPassword("");
   }
 
@@ -38,7 +32,7 @@ export default function SignUpPage() {
     <section className="mx-auto max-w-md rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
       <h1 className="text-2xl font-semibold">Create account</h1>
       <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-300">
-        A verification email will be sent to your address.
+        Create your account with email and password.
       </p>
 
       <form onSubmit={handleSubmit} className="mt-6 space-y-4">

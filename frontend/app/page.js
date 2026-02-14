@@ -12,8 +12,8 @@ export default function Home() {
           Supabase JWT auth with FastAPI
         </h1>
         <p className="max-w-2xl text-lg text-zinc-600 dark:text-zinc-300">
-          This baseline includes email-based signup, login, and a protected
-          backend route that validates Supabase-issued JWTs.
+          This baseline includes signup, login, and a protected backend route
+          that validates Supabase-issued JWTs.
         </p>
         <div className="flex gap-3">
           <Link

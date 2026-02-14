@@ -18,6 +18,5 @@
 ## Features
 
 - Signup with email/password through Supabase.
-- Verification email redirect handling through `app/auth/callback/route.js`.
 - Login page and basic navbar with sign-out.
 - Landing page with protected API test call to FastAPI.
